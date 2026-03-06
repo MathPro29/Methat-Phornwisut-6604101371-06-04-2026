@@ -2,10 +2,10 @@
   "student_id": "6604101371",
   "name": "เมธัส พรวิสุทธิ์",
   "github_repo": "https://github.com/MathPro29/Methat-Phornwisut-6604101371-06-04-2026",
-  "backend_base_url": "https://xxx.onrender.com",
-  "frontend_url": "https://xxx.netlify.app",
+  "backend_base_url": "https://backend-methat-phornwisut-6604101371-06.onrender.com/",
+  "frontend_url": "https://frontend-methat.netlify.app/#/",
   "api": {
-    "health": "https://xxx.onrender.com/api/health",
-    "tasks": "https://xxx.onrender.com/api/tasks"
+    "health": "https://backend-methat-phornwisut-6604101371-06.onrender.com/api/health",
+    "tasks": "https://backend-methat-phornwisut-6604101371-06.onrender.com/api/tasks"
   }
 }
