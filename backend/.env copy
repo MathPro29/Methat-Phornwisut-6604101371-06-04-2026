@@ -1,0 +1,5 @@
+
+# DATABASE_URL=postgresql: Migration
+# DATABASE_URL="postgresql:"
+# PORT=3000
+# NODE_ENV=development
